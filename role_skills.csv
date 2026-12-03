@@ -1,0 +1,13 @@
+role_id,required_skill
+R01,Python
+R01,SQL
+R01,Machine Learning
+R01,Mathematics
+R02,HTML
+R02,CSS
+R02,JavaScript
+R02,Python
+R03,Python
+R03,SQL
+R03,Statistics
+R03,Excel
